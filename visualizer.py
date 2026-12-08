@@ -44,7 +44,7 @@ def show_network(network, title="Topologia da Rede P2P"):
     plt.show()
 
 
-def animate_search(network, result, interval_ms=850):
+def animate_search(network, result, interval_ms=2000):
     g = _build_nx_graph(network)
     pos = nx.spring_layout(g, seed=42)
     nodes_order = list(g.nodes())
